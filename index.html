@@ -303,42 +303,42 @@ button:focus-visible{outline:2px solid var(--p1);outline-offset:2px}
 <script>/* data.js */
 /* 쓰레기장 최강자전 207 — 선수 자료. 체형은 능력치와 모델 비율로만 쓴다. */
 window.CHARS = [
-  { id: 'jaehee', name: '박재희', tag: '코트 밖에서도 농구', hs: 'crop', h: 177, thick: 1.12, hp: 1050, spd: 5.4, pow: 1.05, reach: 1.6, color: 0xff8a2a,
+  { id: 'jaehee', name: '박재희', tag: '코트 밖에서도 농구', hs: 'crop', h: 177, thick: 1.12, hp: 1050, spd: 5.4, pow: 1.08, reach: 1.6, color: 0xff8a2a,
     fit: { kind: 'jersey', top: '#f1f1ee', trim: '#e2571c', num: '23', sleeve: 'none', bottom: '#f1f1ee', shorts: true, socks: '#f1f1ee', shoes: '#e2571c', band: '#e2571c' },
-    skills: [{ name: '3점 슛', desc: '농구공을 높이 쏘아 올린다. 떨어진 자리 주변까지 휩쓴다.', cd: 7 }, { name: '드리블 돌파', desc: '낮게 파고들어 상대를 들이받아 넘어뜨린다.', cd: 6 }],
+    skills: [{ name: '3점 슛', desc: '농구공을 높이 쏘아 올린다. 떨어진 자리 주변까지 휩쓴다.', cd: 7 }, { name: '앵클 브레이커', desc: '좌우로 흔들며 상대를 제치고 지나간다. 지나는 동안은 안 맞고, 제쳐진 상대는 주저앉아 발이 느려진다.', cd: 7 }],
     ult: { name: '버저비터 덩크', desc: '골대를 세우고 달려가, 종료 직전에 덩크를 내리꽂는다.' } },
   { id: 'hyeonu', name: '정현우', tag: '먹는 게 곧 힘', hs: 'buzz', h: 182, thick: 1.5, belly: 1.2, hp: 1200, spd: 4.3, pow: 1.08, reach: 1.55, color: 0xff3b3b,
     fit: { kind: 'tee', top: '#b3202a', trim: '#f2c230', sleeve: 'short', bottom: '#2b2f37', shoes: '#f1f1ee' },
-    skills: [{ name: '지진 점프', desc: '뛰어올라 온몸으로 내리찍는다. 주변을 휩쓴다.', cd: 8 }, { name: '간식 타임', desc: '햄버거를 먹어 체력을 회복한다. 먹는 동안은 무방비다.', cd: 13, ai: 'heal' }],
+    skills: [{ name: '지진 점프', desc: '뛰어올라 온몸으로 내리찍는다. 주변을 휩쓴다.', cd: 8 }, { name: '간식 타임', desc: '햄버거를 먹어 체력을 회복하고, 든든해져서 한동안 몸집이 커진다. 먹는 동안은 무방비다.', cd: 13, ai: 'heal' }],
     ult: { name: '뷔페 초토화', desc: '음식을 비처럼 쏟아붓고, 배부른 몸으로 하늘에서 떨어진다.' } },
   { id: 'seou', name: '김서우', tag: '어깨로 말하는 든든한 형', hs: 'part', h: 176, thick: 1.1, sh: 1.2, hp: 1080, spd: 5.0, pow: 1.02, reach: 1.6, color: 0x4aa8ff,
     fit: { kind: 'track', top: '#1f3a6b', trim: '#f1f1ee', sleeve: 'long', bottom: '#15161a', stripe: '#f1f1ee', shoes: '#f1f1ee' },
-    skills: [{ name: '숄더 태클', desc: '넓은 어깨로 들이받으며 돌진한다. 맞으면 넘어진다.', cd: 6 }, { name: '어깨빵 카운터', desc: '뒤로 빠졌다가 파고들어 어깨로 받아친다. 빠지는 동안은 안 맞는다.', cd: 7 }],
+    skills: [{ name: '숄더 태클', desc: '넓은 어깨로 들이받으며 돌진한다. 맞으면 넘어진다.', cd: 6 }, { name: '어깨 방패', desc: '자세를 잡는 동안 들어온 공격 하나를 튕겨 낸다. 상대가 가까우면 어깨로 되받아쳐 날린다.', cd: 7, ai: 'parry' }],
     ult: { name: '어깨 대포', desc: '세 번 들이받고, 힘을 모아 어깨로 날려 버린다.' } },
   { id: 'jian', name: '이지안', tag: '말이 끊이지 않는 수다쟁이', hs: 'bangs', h: 171, thick: 1.16, belly: 1.12, hp: 1080, spd: 5.0, pow: 1.06, reach: 1.5, color: 0xffd447,
     fit: { kind: 'mix', top: '#e8862a', trim: '#2fa86a', sleeve: 'short', bottom: '#7a3bd6', shorts: true, socks: '#e23b3b', shoes: '#3bd6d0' },
-    skills: [{ name: 'TMI 폭격', desc: '쉬지 않고 떠들어 앞쪽을 밀어낸다.', cd: 6 }, { name: '아무말 대잔치', desc: '아무 말이나 다섯 갈래로 던진다. 맞으면 발이 느려진다.', cd: 6 }],
+    skills: [{ name: 'TMI 폭격', desc: '쉬지 않고 떠들어 앞쪽을 밀어낸다.', cd: 6 }, { name: '잔소리 유도탄', desc: '느리지만 끝까지 따라오는 말풍선을 날린다. 맞으면 4초 동안 스킬을 못 쓴다.', cd: 9 }],
     ult: { name: '끝없는 수다', desc: '끝나지 않는 이야기로 몰아붙이고, 마지막 한마디로 날린다.' } },
-  { id: 'jiho', name: '유지호', tag: '작지만 제일 빠른 패셔니스타', hs: 'twoblock', h: 130, thick: 0.8, hp: 980, spd: 7.0, pow: 1.1, reach: 1.45, color: 0xff4fd8,
+  { id: 'jiho', name: '유지호', tag: '작지만 제일 빠른 패셔니스타', hs: 'twoblock', h: 130, thick: 0.8, hp: 980, spd: 7.0, pow: 1.0, reach: 1.45, color: 0xff4fd8,
     fit: { kind: 'track', top: '#15161a', trim: '#ff4fd8', sleeve: 'long', bottom: '#f1f1ee', stripe: '#ff4fd8', shoes: '#f2c230', glasses: '#111111', shades: true },
-    skills: [{ name: '런웨이 대시', desc: '눈 깜짝할 새 상대 뒤로 돌아가 친다.', cd: 5 }, { name: '플래시 세례', desc: '카메라 플래시를 터뜨려 앞쪽 상대를 잠깐 굳힌다.', cd: 7 }],
+    skills: [{ name: '런웨이 대시', desc: '눈 깜짝할 새 상대 뒤로 돌아가 친다.', cd: 5 }, { name: '옷걸이 부메랑', desc: '옷걸이를 던진다. 휘어져 나갔다가 돌아오며, 가는 길과 오는 길에 한 번씩 맞는다.', cd: 7 }],
     ult: { name: '패션쇼 피날레', desc: '조명 아래 사방에서 몰아치고, 위에서 마무리 포즈로 내리찍는다.' } },
   { id: 'hayul', name: '박하율', tag: '쌀국수에 진심', hs: 'part', h: 180, thick: 1.0, hp: 1000, spd: 5.4, pow: 1.0, reach: 1.8, color: 0x3dff7a,
     fit: { kind: 'apron', top: '#f1f1ee', trim: '#2c7a4a', sleeve: 'short', bottom: '#2b2f37', shoes: '#15161a', plain: true },
-    skills: [{ name: '면치기', desc: '긴 면발을 멀리까지 휘둘러 후려친다.', cd: 5 }, { name: '뜨거운 육수', desc: '육수 세 국자를 뿌린다. 맞으면 발이 느려진다.', cd: 6 }],
+    skills: [{ name: '면치기', desc: '긴 면발로 멀리 있는 상대를 감아 코앞까지 끌어온다.', cd: 6 }, { name: '육수 웅덩이', desc: '뜨거운 육수를 던져 웅덩이를 만든다. 한동안 남아서, 밟은 상대는 계속 데이고 발이 느려진다.', cd: 9 }],
     ult: { name: '특대 쌀국수', desc: '면발로 세 번 후려치고, 곱빼기 그릇을 엎는다.' } },
-  { id: 'sanghyeon', name: '조상현', tag: '오른팔에 흑염룡이 잠든 복서', hs: 'part', h: 175, thick: 0.86, hp: 1000, spd: 5.8, pow: 1.1, reach: 1.55, color: 0x9b5bff,
+  { id: 'sanghyeon', name: '조상현', tag: '오른팔에 흑염룡이 잠든 복서', hs: 'part', h: 175, thick: 0.86, hp: 1050, spd: 5.8, pow: 1.1, reach: 1.55, color: 0x9b5bff,
     fit: { kind: 'tank', top: '#15161a', trim: '#9b5bff', sleeve: 'none', bottom: '#15161a', shorts: true, socks: '#15161a', shoes: '#9b5bff', gloves: '#2a1a4a' },
     skills: [{ name: '흑염 원투', desc: '파고들어 검은 불꽃 주먹을 세 번 꽂는다.', cd: 5 }, { name: '봉인 해제', desc: '오른팔의 봉인을 풀어 한동안 공격력을 올린다. 푸는 동안은 무방비다.', cd: 13, ai: 'buff' }],
     ult: { name: '흑염룡 승천권', desc: '어둠 속에서 열 번 연타하고, 흑염룡을 실은 어퍼컷으로 띄운다.' } },
-  { id: 'ichan', name: '전이찬 & 고명찬', tag: '늘 붙어 다니는 단짝', hs: 'bangs', h: 175, thick: 0.84, hp: 1060, spd: 5.5, pow: 1.09, reach: 1.55, color: 0x62f0e0,
+  { id: 'ichan', name: '찬찬듀오', tag: '전이찬과 고명찬, 늘 붙어 다니는 단짝', hs: 'bangs', h: 175, thick: 0.84, hp: 1100, spd: 5.5, pow: 1.09, reach: 1.55, color: 0x62f0e0,
     fit: { kind: 'hoodie', top: '#2c6f7a', trim: '#62f0e0', sleeve: 'long', bottom: '#33496b', shoes: '#f1f1ee', glasses: '#111111', bigGlasses: true },
     partner: { id: 'myeongchan', name: '고명찬', hs: 'crop', h: 173, thick: 1.0, color: 0x62f0e0, fit: { kind: 'tee', top: '#f1efe8', trim: '#62f0e0', sleeve: 'short', bottom: '#4b4f58', shoes: '#2a2a2e' } },
-    skills: [{ name: '명찬아, 가자!', desc: '고명찬이 옆에서 달려들어 대신 친다.', cd: 6 }, { name: '안경 반사광', desc: '큰 안경에 모은 빛을 쏜다. 맞으면 눈이 부셔 잠깐 굳는다.', cd: 6 }],
-    ult: { name: '찰떡 콤비', desc: '둘이 양쪽에서 번갈아 치고, 동시에 날려 버린다.' } },
+    skills: [{ name: '명찬아, 가자!', desc: '고명찬이 옆에서 달려들어 대신 친다.', cd: 6 }, { name: '안경 반사광', desc: '큰 안경에 모은 빛을 한 줄기로 길게 쏜다. 빛줄기 안에 있으면 계속 맞고, 마지막엔 눈이 부셔 굳는다.', cd: 7 }],
+    ult: { name: '찬찬듀오', desc: '둘이 양쪽에서 번갈아 치고, 동시에 날려 버린다.' } },
   { id: 'seunghyeok', name: '유승혁', tag: '롤 아니면 배구', hs: 'twoblock', h: 175, thick: 1.0, hp: 1030, spd: 5.4, pow: 1.05, reach: 1.65, color: 0x7ad0ff,
     fit: { kind: 'jersey', top: '#17264f', trim: '#7ad0ff', num: '5', sleeve: 'short', bottom: '#15161a', shorts: true, socks: '#f1f1f1', shoes: '#f1f1f1', pads: '#15161a', headset: '#7ad0ff' },
-    skills: [{ name: '강스파이크', desc: '뛰어올라 공을 내리꽂는다. 멀리서도 닿는다.', cd: 6 }, { name: '철벽 블로킹', desc: '뛰어올라 앞을 막는다. 가까운 상대를 쳐내고 날아오는 것도 지운다.', cd: 6 }],
+    skills: [{ name: '강스파이크', desc: '뛰어올라 공을 내리꽂는다. 멀리서도 닿는다.', cd: 6 }, { name: '점화', desc: '상대를 따라가는 불씨를 쏜다. 맞으면 불이 붙어 한동안 체력이 계속 깎인다.', cd: 9 }],
     ult: { name: '펜타킬', desc: '순식간에 네 번 베고, 다섯 번째는 하늘에서 스파이크로 끝낸다.' } }
 ];
 
@@ -1321,13 +1321,6 @@ window.CHARS = [
       G.shoot({ x: p.x, y: p.y, z: p.z, vx: v.vx, vy: v.vy, vz: v.vz, grav: 20, r: 0.5, size: 1.3, owner: f, dmg: 110, hit: { down: true, kb: 8, launch: 6.5, col: col, heavy: true }, kind: 'basket', trail: 0xffc070, life: 3,
         onEnd: (q) => { const c = V3(q.x, 0.15, q.z); boom(c, col, false); FX.crack(c, 2.4, 0x050505, 5); FX.pop('3점!', 'sm', '#ffc070'); if (q.y < 0.5 && Math.hypot(o.x - q.x, o.z - q.z) < 2.3) G.hit(f, o, 75, { down: true, kb: 6, launch: 6, col: col, heavy: true }); } }); }]],
     up(t) { f.y = Math.sin(seg(t, 0.22, 0.7) * PI) * 0.75; } });
-  SK2.jaehee = (f, o) => { const n = f.aim(o).slice(), col = 0xff8a2a, ball = prop('basket'); let done = false;
-    return { dur: 0.8, clip: [[0, 'stance'], [0.1, 'dash'], [0.5, 'shoulder'], [0.62, 'shoulder'], [0.8, 'stance']], ev: [[0.06, () => { sfx('whoosh'); f.armor = 0.45; ball.visible = true; }], [0.6, () => { ball.visible = false; }]],
-      up(t, dt) {
-        if (t > 0.1 && t < 0.52) { moveF(f, n, 14, dt); f.face = Math.atan2(n[0], n[1]); dust(f.pos(0.1), 2, 2); FX.burst(f.pos(0.9), { n: 2, col: [col, 0xffffff], sp: 1, life: 0.25, size: 0.45, size1: 0.05 });
-          if (!done && G.dist(f, o) < 1.45) { done = G.hit(f, o, 100, { down: true, kb: 9, launch: 6.5, col: col, heavy: true, dir: n }); if (done) { FX.ring(o.pos(0), col, 4, 0.4); FX.lines('#ffc070', 0.22); } } }
-        if (ball.visible) { const s = [n[1], -n[0]], b = Math.abs(Math.sin(t * 22)); ball.position.set(f.x + n[0] * 0.45 - s[0] * 0.35, 0.2 + b * 0.75, f.z + n[1] * 0.45 - s[1] * 0.35); ball.rotation.x += dt * 12; if (b < 0.12) sfx('hit'); } },
-      end() { ball.visible = false; } }; };
 
   /* ---------- 정현우: 먹는 힘 ---------- */
   SK.hyeonu = (f, o) => { const n = f.aim(o).slice(), col = 0xff3b3b, d0 = Math.min(2.4, Math.max(0, G.dist(f, o) - 1.2));
@@ -1345,22 +1338,12 @@ window.CHARS = [
     return { dur: 0.8, clip: [[0, 'stance'], [0.13, 'shoulder'], [0.58, 'shoulder'], [0.8, 'stance']], ev: [[0.1, () => { sfx('whoosh'); f.armor = 0.5; dust(f.pos(0.1), 8, 3); FX.ring(f.pos(0), col, 2.2, 0.3); }]],
       up(t, dt) { if (t > 0.13 && t < 0.56) { moveF(f, n, 14, dt); f.face = Math.atan2(n[0], n[1]); FX.burst(f.pos(1.0), { n: 3, col: [col, 0xffffff], sp: 1, life: 0.3, size: 0.55, size1: 0.1 });
           if (!done && G.dist(f, o) < 1.5) { done = G.hit(f, o, 115, { down: true, kb: 11, launch: 6.5, col: col, heavy: true, dir: n }); if (done) { FX.blast(o.pos(1.0), col, 2.2, 0.35); FX.ring(o.pos(0), col, 4.5, 0.45); FX.lines('#cfe8ff', 0.25); } } } } }; };
-  SK2.seou = (f, o) => { const col = 0x4aa8ff, n0 = f.aim(o).slice();
-    return { dur: 0.78, clip: [[0, 'stance'], [0.07, 'hit2'], [0.26, 'crouch'], [0.36, 'shoulder'], [0.55, 'shoulder'], [0.78, 'stance']], ev: [
-        [0, () => { f.iframe = Math.max(f.iframe, 0.3); sfx('whoosh'); }], [0.28, () => sfx('whoosh')],
-        [0.38, () => { sfx('swing'); const n = f.fwd(), p = f.pos(1.3); p.x += n[0] * 0.8; p.z += n[1] * 0.8; FX.blast(p, col, 1.4, 0.22); FX.ring(p, 0xffffff, 2.2, 0.3, { dir: [n[0], 0, n[1]], vel: 6, r0: 0.3 }); if (G.dist(f, o) < f.def.reach + 0.6) G.hit(f, o, 105, { down: true, kb: 10, launch: 6.5, col: col, heavy: true }); }]],
-      up(t, dt) { const n = f.aim(o), d = G.dist(f, o);
-        if (t < 0.22) { moveF(f, n0, -9, dt); FX.burst(f.pos(1.1), { n: 2, col: [col, 0xcfe8ff], sp: 0.6, life: 0.25, size: 0.5, size1: 0.05 }); }
-        else if (t > 0.26 && t < 0.38) { if (!f.puppet) f.face = Math.atan2(n[0], n[1]); if (d > 1.2) moveF(f, n, 26, dt); FX.burst(f.pos(1.1), { n: 3, col: [col, 0xffffff], sp: 0.6, life: 0.25, size: 0.5, size1: 0.05 }); } } }; };
 
   /* ---------- 이지안: 수다 ---------- */
   const CHAT = ['근데 있잖아', '아 맞다!', '그건 그렇고', '아니 들어 봐', '내가 어제'];
   SK.jian = (f, o) => { const col = 0xffd447; const wave = () => { const n = f.fwd(), p = f.pos(f.rig.headY - 0.05); p.x += n[0] * 0.4; p.z += n[1] * 0.4; FX.ring(p, col, 2.6, 0.5, { dir: [n[0], 0, n[1]], vel: 11, r0: 0.3 }); FX.ring(p, 0xffffff, 1.6, 0.4, { dir: [n[0], 0, n[1]], vel: 13, r0: 0.2 }); sfx('blip'); };
     return { dur: 0.8, clip: [[0, 'stance'], [0.14, 'shout'], [0.6, 'shout'], [0.8, 'stance']], ev: [[0.1, () => G.say(f, CHAT[(Math.random() * CHAT.length) | 0], '#ffe9a0')], [0.2, () => { sfx('shout'); wave(); FX.shake(0.25); }], [0.24, () => {
         const n = f.fwd(), a = f.aim(o); if (G.dist(f, o) < 5.4 && n[0] * a[0] + n[1] * a[1] > 0.55) G.hit(f, o, 105, { kb: 13, stun: 0.5, col: col, heavy: true }); }], [0.32, wave], [0.44, wave]] }; };
-  SK2.jian = (f, o) => ({ dur: 0.6, clip: [[0, 'stance'], [0.12, 'speech'], [0.42, 'point'], [0.6, 'stance']], ev: [[0.2, () => { const n = f.aim(o), p = f.pos(f.rig.headY - 0.1), cols = [0xffd447, 0xff8a7a, 0x7ad0ff, 0x9dffb8, 0xffffff]; sfx('shout');
-      [-0.36, -0.18, 0, 0.18, 0.36].forEach((da, i) => { const c = Math.cos(da), s = Math.sin(da), vx = n[0] * c + n[1] * s, vz = -n[0] * s + n[1] * c;
-        G.shoot({ x: p.x + vx * 0.4, y: Math.max(1.15, p.y), z: p.z + vz * 0.4, vx: vx * 18, vy: 0, vz: vz * 18, r: 0.32, owner: f, dmg: 25, hit: { kb: 1.5, stun: 0.22, slow: 2.2, col: cols[i] }, kind: 'word', col: cols[i], trail: cols[i], tsys: 'Q', tsize: 0.1, life: 1.1, nospin: true, face: Math.atan2(vx, vz) }); }); }]] });
 
   /* ---------- 유지호: 속도와 패션 ---------- */
   SK.jiho = (f, o) => { const col = 0xff4fd8;
@@ -1369,23 +1352,9 @@ window.CHARS = [
         [0.24, () => { if (!f.puppet && G.dist(f, o) < 10) { const b = o.fwd(); f.x = G.clamp(o.x - b[0] * 1.1, -7.6, 7.6); f.z = G.clamp(o.z - b[1] * 1.1, -5.2, 5.6); const n = f.aim(o); f.face = Math.atan2(n[0], n[1]); G.camCut = true; } f.rig.root.visible = true; glit(f.pos(0.8), col); sfx('zap'); }],
         [0.33, () => { sfx('swing'); const p = o.pos(1.0); FX.slash(p, 0, f.face, 0.4, col, 2.2, 0.2); FX.slash(p, 0, f.face, -0.5, 0xffffff, 1.7, 0.16); if (G.dist(f, o) < 2.0) G.hit(f, o, 115, { kb: 7, stun: 0.45, col: col, heavy: true }); }]],
       end() { f.rig.root.visible = true; } }; };
-  SK2.jiho = (f, o) => { const col = 0xff4fd8;
-    return { dur: 0.7, clip: [[0, 'stance'], [0.12, 'point'], [0.5, 'point'], [0.7, 'stance']], ev: [[0.06, () => { sfx('charge'); G.say(f, '여기 보세요~', '#ffb0ee'); }], [0.26, () => {
-        const n = f.fwd(), a = f.aim(o), p = f.pos(f.rig.headY); p.x += n[0] * 0.6; p.z += n[1] * 0.6; sfx('zap'); FX.blast(p, 0xffffff, 2.6, 0.22); FX.light(p, 0xffffff, 6, 0.25); FX.ring(p, 0xffffff, 3.4, 0.35, { dir: [n[0], 0, n[1]], vel: 9, r0: 0.4 }); FX.ring(p, col, 2.4, 0.3, { dir: [n[0], 0, n[1]], vel: 12, r0: 0.3 }); glit(p, col, 20);
-        if (G.dist(f, o) < 4.4 && n[0] * a[0] + n[1] * a[1] > 0.5 && G.hit(f, o, 95, { kb: 2, stun: 0.75, col: 0xffffff, heavy: true })) { G.say(o, '눈부셔!', '#ffffff'); } }], [0.34, () => sfx('blip')]] }; };
 
   /* ---------- 박하율: 쌀국수 ---------- */
   const noodle = (a, b, col) => { for (let i = 0; i <= 14; i++) { const k = i / 14; FX.dot(lerp(a.x, b.x, k), lerp(a.y, b.y, k) + Math.sin(k * PI * 3) * 0.12, lerp(a.z, b.z, k), i % 2 ? 0xffffff : col, 0.22, 0.22); } };
-  SK.hayul = (f, o) => { const col = 0xfff0c8;
-    return { dur: 0.62, clip: [[0, 'stance'], [0.13, 'throwW'], [0.24, 'throwP'], [0.42, 'throwP'], [0.62, 'stance']], ev: [[0.12, () => sfx('whoosh')], [0.22, () => {
-        const n = f.fwd(), a = f.aim(o), h = f.handPos('r'), p = f.pos(1.05); p.x += n[0] * 2.4; p.z += n[1] * 2.4; noodle(h, V3(f.x + n[0] * 3.9, 0.9, f.z + n[1] * 3.9), col);
-        FX.slash(p, PI / 2, f.face, 0, col, 3.8, 0.26); FX.slash(p, PI / 2, f.face, 0.3, 0xffffff, 3.0, 0.2); FX.burst(p, { n: 20, col: [col, 0xffffff], sp: 7, life: 0.3, size: 0.2, flat: 0.2, drag: 3 }); sfx('swing');
-        if (G.dist(f, o) < 4.0 && n[0] * a[0] + n[1] * a[1] > 0.2) G.hit(f, o, 100, { kb: 9, stun: 0.42, col: col, heavy: true }); }]] }; };
-  SK2.hayul = (f, o) => ({ dur: 0.58, clip: [[0, 'stance'], [0.12, 'throwW'], [0.22, 'throwP'], [0.4, 'throwP'], [0.58, 'stance']], ev: [[0.2, () => {
-      const n = f.aim(o), p = f.handPos('r'), col = 0xd9a05a; sfx('swing'); steam(p, 6);
-      [-0.2, 0, 0.2].forEach((da) => { const c = Math.cos(da), s = Math.sin(da), vx = n[0] * c + n[1] * s, vz = -n[0] * s + n[1] * c;
-        G.shoot({ x: p.x, y: p.y, z: p.z, vx: vx * 15, vy: 2.6, vz: vz * 15, grav: 9, r: 0.34, owner: f, dmg: 42, hit: { slow: 2.6, stun: 0.2, kb: 1.5, col: col }, kind: 'blob', col: col, trail: 0xffffff, tsys: 'N', life: 2,
-          onEnd: (q) => { FX.splat(q, rnd(0.7, 1.1), col, 7); steam(V3(q.x, Math.max(0.2, q.y), q.z), 10); sfx('splat'); } }); }); }]] });
 
   /* ---------- 조상현: 흑염룡 복서 ---------- */
   SK.sanghyeon = (f, o) => { const col = 0x9b5bff; const punch = (dmg, last) => () => { sfx('swing'); const n = f.fwd(), p = f.pos(1.3); p.x += n[0] * 0.9; p.z += n[1] * 0.9; FX.slash(p, 0, f.face, rnd(-0.7, 0.7), last ? 0x15101f : col, last ? 2.2 : 1.5, 0.18); flame(p, last ? 14 : 6);
@@ -1397,7 +1366,7 @@ window.CHARS = [
         [0.72, () => { if (!f.puppet) G.setBuff(f, 1.3, 9); const p = f.pos(0); FX.pillar(p, col, 1.2, 6, 0.7); FX.ring(p, col, 4.5, 0.6); FX.ring(p, 0x15101f, 3, 0.45); FX.light(f.pos(1.2), col, 4, 0.5); flame(f.pos(1.0), 30); sfx('boom'); FX.shake(0.3); G.say(f, '봉인 해제! 공격력 ▲', '#c9b8ff'); }]],
       up(t) { if (t < 0.72) { const h = f.handPos('r'); implode(h, col, 2, 0.9); flame(h, 2); aura(f, col, 1); } } }; };
 
-  /* ---------- 전이찬 & 고명찬 ---------- */
+  /* ---------- 찬찬듀오 (전이찬과 고명찬) ---------- */
   SK.ichan = (f, o) => { const col = 0x62f0e0, pt = partner(f); let s0 = null, hitD = false, back = false;
     return { dur: 0.9, clip: [[0, 'stance'], [0.1, 'point'], [0.6, 'point'], [0.9, 'stance']], ev: [[0.06, () => { sfx('whistle'); G.say(f, '명찬아, 가자!', '#bffff5'); pt.busy = true; s0 = { x: pt.x, z: pt.z }; ptPlay(pt, [[0, 'dash']]); }]],
       up(t, dt) { if (!s0 || back) return; const k = seg(t, 0.14, 0.44);
@@ -1406,12 +1375,6 @@ window.CHARS = [
           const dx = o.x - s0.x, dz = o.z - s0.z, l = Math.hypot(dx, dz) || 1; if (Math.hypot(o.x - pt.x, o.z - pt.z) < 1.9) G.hit(f, o, 120, { kb: 8, stun: 0.45, col: col, heavy: true, dir: [dx / l, dz / l] }); }
         if (t > 0.7) { back = true; pt.busy = false; } },
       end() { pt.busy = false; } }; };
-  SK2.ichan = (f, o) => { const col = 0xcffffa;
-    return { dur: 0.62, clip: [[0, 'stance'], [0.12, 'arms'], [0.24, 'point'], [0.44, 'point'], [0.62, 'stance']], ev: [[0.04, () => sfx('charge')], [0.24, () => {
-        const n = f.aim(o), p = f.pos(f.rig.headY); p.x += n[0] * 0.3; p.z += n[1] * 0.3; sfx('zap'); FX.blast(p, 0xffffff, 1.2, 0.2); FX.light(p, 0xffffff, 4, 0.2);
-        G.shoot({ x: p.x, y: Math.max(1.15, p.y - 0.15), z: p.z, vx: n[0] * 27, vy: -0.6, vz: n[1] * 27, r: 0.36, size: 1.6, owner: f, dmg: 92, hit: { kb: 4, stun: 0.6, col: 0xffffff, heavy: true }, kind: 'beam', col: col, trail: 0xffffff, tsys: 'A', tsize: 0.3, life: 1.2, nospin: true, face: Math.atan2(n[0], n[1]),
-          onEnd: (q) => { const c = V3(q.x, q.y, q.z); FX.blast(c, 0xffffff, 1.4, 0.25); FX.burst(c, { n: 20, col: [0xffffff, 0x62f0e0], sp: 7, life: 0.35, size: 0.18 }); FX.light(c, 0xffffff, 3, 0.2); } }); }]],
-      up(t) { if (t < 0.24) { const p = f.pos(f.rig.headY); implode(p, 0xffffff, 2, 0.8); } } }; };
 
   /* ---------- 유승혁: 배구와 게임 ---------- */
   SK.seunghyeok = (f, o) => ({ dur: 0.9, clip: [[0, 'stance'], [0.14, 'serveToss'], [0.3, 'spikeW'], [0.44, 'spikeW'], [0.52, 'spike'], [0.7, 'spike'], [0.9, 'stance']], ev: [[0.16, () => sfx('whoosh')], [0.5, () => {
@@ -1419,11 +1382,114 @@ window.CHARS = [
       G.shoot({ x: p.x, y: p.y, z: p.z, vx: tx / l * 25, vy: ty / l * 25, vz: tz / l * 25, r: 0.42, owner: f, dmg: 110, hit: { kb: 8, stun: 0.42, col: col, heavy: true }, kind: 'volley', trail: col, tsize: 0.5, life: 1.4,
         onEnd: (q) => { if (q.y < 0.4) { FX.ring(q, col, 3, 0.4); dust(q, 8, 3); } } }); }]],
     up(t) { f.y = Math.sin(seg(t, 0.2, 0.78) * PI) * 1.15; } });
-  SK2.seunghyeok = (f, o) => ({ dur: 0.76, clip: [[0, 'stance'], [0.12, 'crouch'], [0.26, 'blockUp'], [0.55, 'blockUp'], [0.76, 'stance']], ev: [[0.14, () => { sfx('whoosh'); f.armor = 0.5; }], [0.28, () => {
-      const n = f.fwd(), a = f.aim(o), p = f.pos(1.6), col = 0x7ad0ff; p.x += n[0] * 1.0; p.z += n[1] * 1.0; FX.ring(p, col, 2.6, 0.4, { dir: [n[0], 0, n[1]], vel: 3, r0: 0.6 }); FX.ring(p, 0xffffff, 1.8, 0.3, { dir: [n[0], 0, n[1]], vel: 5, r0: 0.4 }); FX.pillar(V3(p.x, 0, p.z), col, 0.9, 4, 0.35); sfx('heavy');
-      G.clearProjNear(f.x + n[0] * 1.4, f.z + n[1] * 1.4, 2.8, f);
-      if (G.dist(f, o) < 2.7 && n[0] * a[0] + n[1] * a[1] > 0.3) G.hit(f, o, 95, { kb: 12, stun: 0.45, col: col, heavy: true }); }], [0.4, () => { const n = f.fwd(); G.clearProjNear(f.x + n[0] * 1.4, f.z + n[1] * 1.4, 2.8, f); }]],
-    up(t) { f.y = Math.sin(seg(t, 0.2, 0.62) * PI) * 0.9; } });
+
+  /* =====================================================
+     2차: 겹치던 스킬을 캐릭터마다 다른 방식으로 바꿨다.
+     지속 효과(장판·화상·부메랑·몸집)는 경기 중 매 프레임 G.tickFx가 돌린다. 판정은 늘 시전자 화면에서만 한다.
+     ===================================================== */
+  let fxs = [];
+  const addFx = e => { e.t = 0; fxs.push(e); return e; };
+  const foes = f => { const m = G.getM(); return m ? m.fs.filter(e => e.team !== f.team && e.hp > 0) : []; };
+  G.clearFx = function () { for (const e of fxs) if (e.end) e.end(); fxs = []; const m = G.getM && G.getM(); if (m) for (const f of m.fs) { f.bigT = 0; f.bigK = 0; f.rig.root.scale.setScalar(1); } };
+  G.tickFx = function (dt) {
+    for (const e of fxs) { e.t += dt; if (e.up(e, dt) === false || e.t >= e.life) { e.dead = true; if (e.end) e.end(); } }
+    fxs = fxs.filter(e => !e.dead);
+    const m = G.getM(); if (m) for (const f of m.fs) if (f.bigT > 0 || f.bigK > 0.002) { f.bigT = Math.max(0, (f.bigT || 0) - dt); f.bigK = (f.bigK || 0) + ((f.bigT > 0 ? 1 : 0) - (f.bigK || 0)) * Math.min(1, dt * 6); f.rig.root.scale.setScalar(1 + 0.22 * f.bigK); }
+  };
+  const bubbleT = ctex(128, 64, (g) => { g.fillStyle = '#fffbe6'; g.fillRect(0, 0, 128, 64); g.fillStyle = '#e2571c'; g.font = '900 26px sans-serif'; g.textAlign = 'center'; g.fillText('ㅋㅋ', 32, 40); g.fillStyle = '#1f4fd6'; g.fillText('…!?', 96, 40); });
+  projGeo.bubble = new THREE.SphereGeometry(0.34, 16, 12);
+  const _pm2 = G.projMesh; G.projMesh = function (kind, col) { if (kind === 'bubble') { const m = new THREE.Mesh(projGeo.bubble, BM({ map: bubbleT })); m.scale.set(1.25, 0.9, 1.25); return m; } return _pm2(kind, col); };
+  BUILD.laser = g => { mesh(new THREE.BoxGeometry(0.2, 0.2, 1), BM({ color: 0x62f0e0, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false }), 0, 0, 0.5, g); mesh(new THREE.BoxGeometry(0.07, 0.07, 1), BM({ color: 0xffffff }), 0, 0, 0.5, g); };
+  const hangerGeo = [new THREE.TorusGeometry(0.3, 0.028, 6, 3), new THREE.TorusGeometry(0.08, 0.022, 6, 10, PI * 1.3)];
+  const turnTo = (a, b, k) => { let d = b - a; while (d > PI) d -= PI * 2; while (d < -PI) d += PI * 2; return a + Math.max(-k, Math.min(k, d)); };
+
+  /* 박재희 — 앵클 브레이커: 좌우로 흔들며 상대를 지나쳐 간다. 지나치는 동안은 안 맞고, 제친 상대는 주저앉아 발이 느려진다 */
+  SK2.jaehee = (f, o) => { const col = 0xff8a2a, ball = prop('basket'), n = f.aim(o).slice(), s = [n[1], -n[0]], d0 = G.dist(f, o), L = d0 < 4.8 ? d0 + 1.4 : 4.0, x0 = f.x, z0 = f.z; let done = false, gt = 0;
+    return { dur: 0.74, clip: [[0, 'stance'], [0.08, 'dash'], [0.24, 'crouch'], [0.36, 'dash'], [0.52, 'dash'], [0.74, 'stance']], ev: [[0.04, () => { sfx('whoosh'); f.iframe = Math.max(f.iframe, 0.46); ball.visible = true; }], [0.26, () => sfx('whoosh')], [0.56, () => { ball.visible = false; }]],
+      up(t, dt) { const k = ease(seg(t, 0.06, 0.5)), lat = Math.sin(k * PI * 2) * 1.15;
+        if (!f.puppet && t < 0.5) { f.x = G.clamp(x0 + n[0] * L * k + s[0] * lat, -7.6, 7.6); f.z = G.clamp(z0 + n[1] * L * k + s[1] * lat, -5.2, 5.6); f.face = Math.atan2(n[0] + s[0] * Math.cos(k * PI * 2) * 0.8, n[1] + s[1] * Math.cos(k * PI * 2) * 0.8); }
+        if (t > 0.06 && t < 0.5) { gt -= dt; if (gt <= 0) { gt = 0.045; FX.burst(f.pos(0.9), { n: 5, col: [col, 0xffc070], sp: 0.4, life: 0.32, size: 0.7, size1: 0.05 }); FX.ring(f.pos(0.05), col, 1.1, 0.3, { a: 0.6 }); } dust(f.pos(0.1), 1, 2); }
+        if (!done && k > 0.55 && d0 < 4.8) { done = true; if (G.dist(f, o) < 2.6 && G.hit(f, o, 92, { down: true, launch: 3.5, kb: 1, slow: 3.2, col: col, heavy: true, dir: [-n[0], -n[1]] })) { G.say(o, '발목이…!', '#ffc070'); FX.ring(o.pos(0.05), col, 3.2, 0.45); FX.ring(o.pos(0.05), 0xffffff, 2, 0.35); FX.lines('#ffc070', 0.2); } }
+        if (ball.visible) { const b = Math.abs(Math.sin(t * 24)), fw = f.fwd(); ball.position.set(f.x + fw[0] * 0.4 + s[0] * lat * 0.35, 0.2 + b * 0.7, f.z + fw[1] * 0.4 + s[1] * lat * 0.35); ball.rotation.x += dt * 12; }
+        if (t >= 0.5 && !f.puppet) { const a = f.aim(o); f.face = turnTo(f.face, Math.atan2(a[0], a[1]), dt * 14); } },
+      end() { ball.visible = false; } }; };
+
+  /* 정현우 — 간식 타임: 회복하고, 든든해진 만큼 한동안 몸집이 커진다 */
+  const _snack = SK2.hyeonu;
+  SK2.hyeonu = (f, o) => { const sc = _snack(f, o); sc.ev.push([0.8, () => { f.bigT = 6; FX.ring(f.pos(0.05), 0xff3b3b, 4.2, 0.5); dust(f.pos(0.1), 10, 3); FX.shake(0.25); }]); return sc; };
+
+  /* 김서우 — 어깨 방패: 자세를 잡는 동안 들어온 공격 하나를 튕겨 내고, 가까이 있으면 어깨로 되받아친다 */
+  SK2.seou = (f, o) => { const col = 0x4aa8ff; let t0 = 0, used = false, hitT = 0, tgt = null, cdone = false, gt = 0;
+    const sc = { dur: 0.98, clip: [[0, 'stance'], [0.08, 'guard'], [0.72, 'guard'], [0.98, 'stance']], ev: [[0.02, () => { sfx('guard'); G.say(f, '어깨 방패', '#cfe8ff'); }]],
+      parrying: () => t0 > 0.05 && t0 < 0.74 && !used,
+      parry(att) { if (!sc.parrying()) return false; used = true; hitT = t0; tgt = att; const a = f.aim(att), p = f.pos(1.25); p.x += a[0] * 0.5; p.z += a[1] * 0.5;
+        FX.ring(p, 0xffffff, 3.2, 0.32, { dir: [a[0], 0, a[1]], r0: 0.3 }); FX.ring(p, col, 2.2, 0.4, { dir: [a[0], 0, a[1]], vel: 5, r0: 0.3 }); FX.blast(p, col, 2.0, 0.25); FX.light(p, 0x9fe8ff, 4, 0.3); FX.burst(p, { n: 30, col: [0x9fe8ff, 0xffffff], sp: 8, life: 0.35, size: 0.18, drag: 3 }); FX.lines('#cfe8ff', 0.2); FX.shake(0.4);
+        sfx('guard'); sfx('bell'); G.freeze = Math.max(G.freeze || 0, 0.09); G.say(f, '튕겨냈다!', '#cfe8ff'); f.iframe = Math.max(f.iframe, 0.55); f.face = Math.atan2(a[0], a[1]); f.play([[0, 'guard'], [0.07, 'shoulder'], [0.3, 'shoulder'], [0.46, 'stance']]); return true; },
+      up(t, dt) { t0 = t;
+        if (!used && t > 0.05 && t < 0.74) { gt -= dt; const fw = f.fwd(), p = f.pos(1.25); p.x += fw[0] * 0.55; p.z += fw[1] * 0.55; if (gt <= 0) { gt = 0.16; FX.ring(p, 0x9fe8ff, 1.5, 0.3, { dir: [fw[0], 0, fw[1]], r0: 1.1, a: 0.7 }); } aura(f, col, 1); }
+        if (used && !cdone && t >= hitT + 0.1) { cdone = true; const d = G.dist(f, tgt); if (d < 3.6 && tgt.hp > 0) { const a = f.aim(tgt); if (!f.puppet) { const st = Math.max(0, Math.min(d - 1.0, 2.2)); f.x += a[0] * st; f.z += a[1] * st; } sfx('whoosh');
+            if (G.hit(f, tgt, 125, { down: true, kb: 12, launch: 7, col: col, heavy: true })) { FX.blast(tgt.pos(1.0), col, 2.4, 0.35); FX.ring(tgt.pos(0), col, 4.5, 0.45); FX.pillar(tgt.pos(0), col, 0.9, 5, 0.4); } } } } };
+    return sc; };
+
+  /* 이지안 — 잔소리 유도탄: 느리지만 끝까지 따라오는 말풍선. 맞으면 4초 동안 스킬을 못 쓴다 */
+  SK2.jian = (f, o) => ({ dur: 0.7, clip: [[0, 'stance'], [0.12, 'speech'], [0.3, 'point'], [0.5, 'point'], [0.7, 'stance']], ev: [[0.06, () => G.say(f, '잠깐, 내 얘기 좀 들어 봐', '#ffe9a0')], [0.28, () => { const n = f.aim(o), p = f.pos(f.rig.headY), cols = [0xffd447, 0xff8a7a, 0x7ad0ff, 0x9dffb8, 0xffffff]; sfx('shout');
+      FX.ring(p, 0xffd447, 1.8, 0.35, { dir: [n[0], 0, n[1]], vel: 6, r0: 0.3 });
+      G.shoot({ x: p.x + n[0] * 0.6, y: 1.5, z: p.z + n[1] * 0.6, vx: n[0] * 8.5, vy: 0, vz: n[1] * 8.5, r: 0.5, owner: f, dmg: 70, hit: { kb: 2, stun: 0.45, seal: 4, col: 0xffd447, heavy: true }, kind: 'bubble', trail: 0xffe9a0, tsys: 'Q', tsize: 0.13, life: 4.2, home: 3.4, flat: true,
+        onEnd: (q) => { const c = V3(q.x, q.y, q.z); FX.burst(c, { n: 34, col: cols, sp: 6, up: 1, life: 0.6, size: 0.2, sys: 'Q', grav: 6 }); FX.ring(c, 0xffd447, 2.6, 0.4, { dir: [0, 1, 0] }); FX.blast(c, 0xffe9a0, 1.5, 0.25); sfx('blip'); sfx('shout');
+          const t = foes(f).find(e => Math.hypot(e.x - q.x, e.z - q.z) < 1.4); if (t && q.y > 0.3) G.say(t, '귀가 멍… 스킬 봉인!', '#ff8a7a'); } }); }]] });
+
+  /* 유지호 — 옷걸이 부메랑: 휘어져 나갔다가 돌아온다. 가는 길과 오는 길에 한 번씩 맞는다 */
+  SK2.jiho = (f, o) => ({ dur: 0.6, clip: [[0, 'stance'], [0.1, 'throwW'], [0.2, 'throwP'], [0.4, 'throwP'], [0.6, 'stance']], ev: [[0.18, () => {
+      const n = f.aim(o).slice(), p0 = f.handPos('r'), col = 0xff4fd8, R = Math.min(9.5, Math.max(5, G.dist(f, o) + 2.2)), T = 1.0, m = new THREE.Group(), mat = BM({ color: col }), done = [[], []]; let last = V3(p0.x, 1.15, p0.z);
+      m.add(new THREE.Mesh(hangerGeo[0], mat)); const hk = new THREE.Mesh(hangerGeo[1], mat); hk.position.set(0, 0.36, 0); m.add(hk); m.children[0].rotation.z = PI / 2; m.rotation.x = PI / 2; const g = new THREE.Group(); g.add(m); g.scale.setScalar(1.5); G.scene.add(g); sfx('swing'); sfx('whoosh');
+      addFx({ life: T, up(e, dt) { const k = e.t / T, ph = k < 0.5 ? 0 : 1, a = Math.sin(k * PI) * R, side = Math.sin(k * PI * 2) * 0.7, ox = lerp(p0.x, f.x, k * k), oz = lerp(p0.z, f.z, k * k), x = ox + n[0] * a + n[1] * side, z = oz + n[1] * a - n[0] * side;
+          g.position.set(x, 1.15, z); g.rotation.y += dt * 24; last.set(x, 1.15, z);
+          for (let i = 0; i < 2; i++) FX.emit('Q', x + rnd(-0.15, 0.15), 1.15 + rnd(-0.1, 0.1), z + rnd(-0.15, 0.15), rnd(-0.5, 0.5), rnd(-0.2, 0.6), rnd(-0.5, 0.5), i ? 0xffffff : col, 0.16, 0.03, 0.3, 0, 0);
+          for (const t of foes(f)) if (done[ph].indexOf(t) < 0 && Math.hypot(t.x - x, t.z - z) < 1.05 && t.y < 1.7) { done[ph].push(t); const dx = f.x - t.x, dz = f.z - t.z, l = Math.hypot(dx, dz) || 1;
+            if (G.hit(f, t, ph ? 58 : 48, ph ? { kb: 7, stun: 0.45, col: col, heavy: true, dir: [dx / l, dz / l] } : { kb: 2, stun: 0.38, col: col, dir: n })) { glit(t.pos(1.1), col, 14); FX.slash(t.pos(1.1), 0, g.rotation.y, 0, ph ? 0xffffff : col, 2.0, 0.16); } } },
+        end() { G.scene.remove(g); mat.dispose(); glit(last, col, 10); } }); }]] });
+
+  /* 박하율 — 면치기: 면발로 감아서 끌어온다. 육수 웅덩이: 한동안 남아 밟은 상대를 데우고 느리게 한다 */
+  const strand = (a, b, col, t) => { for (let i = 0; i <= 16; i++) { const k = i / 16; FX.dot(lerp(a.x, b.x, k), lerp(a.y, b.y, k) + Math.sin(k * PI * 3 + t * 30) * 0.13 * Math.sin(k * PI), lerp(a.z, b.z, k), i % 2 ? 0xffffff : col, 0.2, 0.05); } };
+  SK.hayul = (f, o) => { const col = 0xfff0c8; let got = null, d1 = 0;
+    return { dur: 0.78, clip: [[0, 'stance'], [0.12, 'throwW'], [0.22, 'throwP'], [0.34, 'throwP'], [0.46, 'grab'], [0.6, 'grab'], [0.78, 'stance']], ev: [[0.12, () => sfx('whoosh')], [0.26, () => { const n = f.fwd(), a = f.aim(o), d = G.dist(f, o); sfx('swing');
+        if (d < 4.7 && n[0] * a[0] + n[1] * a[1] > 0.25 && G.hit(f, o, 88, { kb: -Math.max(0, Math.min(20, (d - 1.2) * 6.4)), stun: 0.62, col: col, heavy: true })) { got = o; d1 = d; sfx('splat'); G.say(o, '후루룩!', '#fff0c8'); steam(o.pos(1.1), 10); FX.ring(o.pos(1.0), col, 2.2, 0.3, { dir: [-a[0], 0, -a[1]], vel: 8, r0: 0.3 }); } }]],
+      up(t) { if (t > 0.2 && t < 0.56) { const h = f.handPos('r'), n = f.fwd(); let e;
+          if (got && t >= 0.26) e = got.pos(1.1); else { const r = t < 0.26 ? lerp(0.6, 4.5, seg(t, 0.2, 0.26)) : lerp(4.5, 0.6, seg(t, 0.3, 0.5)); e = V3(f.x + n[0] * r, 1.0, f.z + n[1] * r); }
+          strand(h, e, col, t); if (got) steam(e, 1); } } }; };
+  const puddle = (f, x, z) => { const col = 0xd9a05a, r = 1.9, c = V3(x, 0.05, z); FX.splat(c, 2.4, col, 5.2); steam(V3(x, 0.4, z), 24); sfx('splat');
+    addFx({ life: 4.6, nx: 0.3, rt: 0, up(e, dt) { for (let i = 0; i < 2; i++) { const a = rnd(0, 6.28), q = Math.sqrt(Math.random()) * r; FX.emit('N', x + Math.cos(a) * q, 0.12, z + Math.sin(a) * q, 0, rnd(1.2, 2.4), 0, 0xffffff, 0.3, 0.8, 0.8, 0, 1.2, 0.35); }
+        e.rt -= dt; if (e.rt <= 0) { e.rt = 0.55; FX.ring(c, col, r, 0.5, { r0: r * 0.5, a: 0.55 }); FX.emit('A', x + rnd(-1, 1), 0.1, z + rnd(-1, 1), 0, 1.5, 0, 0xffc070, 0.3, 0.05, 0.5, 0, 0); }
+        if (e.t >= e.nx) { e.nx += 0.5; for (const t of foes(f)) if (Math.hypot(t.x - x, t.z - z) < r && t.y < 0.6) G.hit(f, t, 12, { dot: true, ub: true, slow: 1.0, col: col, css: '#ffd9a0' }); } } }); };
+  SK2.hayul = (f, o) => ({ dur: 0.72, clip: [[0, 'stance'], [0.14, 'throwW'], [0.28, 'throwP'], [0.5, 'throwP'], [0.72, 'stance']], ev: [[0.1, () => sfx('whoosh')], [0.26, () => {
+      const p = f.handPos('r'), col = 0xd9a05a, v = lob(p, o, 13, 20, 2.2); sfx('swing'); steam(p, 6);
+      G.shoot({ x: p.x, y: p.y, z: p.z, vx: v.vx, vy: v.vy, vz: v.vz, grav: 20, r: 0.5, size: 2.2, owner: f, dmg: 42, hit: { kb: 2, stun: 0.3, slow: 2, col: col }, kind: 'blob', col: col, trail: 0xffffff, tsys: 'N', tsize: 0.5, life: 3,
+        onEnd: (q) => puddle(f, G.clamp(q.x, -7.6, 7.6), G.clamp(q.z, -5.2, 5.6)) }); }]] });
+
+  /* 조상현 — 흑염 원투: 마지막 주먹에 검은 불기둥이 솟는다 */
+  const _one2 = SK.sanghyeon;
+  SK.sanghyeon = (f, o) => { const sc = _one2(f, o); sc.ev.push([0.48, () => { const n = f.fwd(), p = f.pos(0); p.x += n[0] * 1.1; p.z += n[1] * 1.1; FX.pillar(p, 0x9b5bff, 0.7, 5.5, 0.45); FX.pillar(p, 0x15101f, 0.35, 5.5, 0.45); FX.ring(p, 0x9b5bff, 2.6, 0.35); for (let i = 0; i < 10; i++) { const a = i * 0.63; FX.emit('A', p.x + Math.cos(a) * 0.5, i * 0.35, p.z + Math.sin(a) * 0.5, -Math.sin(a) * 3, 5, Math.cos(a) * 3, i % 2 ? 0x9b5bff : 0x5a2a9a, 0.4, 0.05, 0.45, 0, 0.5); } }]); return sc; };
+
+  /* 찬찬듀오 — 안경 반사광: 한 줄기 빛을 쭉 쏜다. 빛줄기 안에 있으면 계속 맞고, 마지막에 눈이 부셔 굳는다 */
+  SK2.ichan = (f, o) => { const lz = prop('laser'), col = 0x62f0e0, R = 9; let on = false;
+    const tick = (dmg, last) => () => { const n = f.fwd(); sfx('zap'); for (const t of foes(f)) { const rx = t.x - f.x, rz = t.z - f.z, al = rx * n[0] + rz * n[1], pe = Math.abs(rx * n[1] - rz * n[0]); if (al > 0.2 && al < R && pe < 0.8) { if (G.hit(f, t, dmg, last ? { kb: 6, stun: 0.65, col: 0xffffff, heavy: true, dir: n } : { kb: 0.5, stun: 0.22, col: col, dir: n }) && last) G.say(t, '눈부셔!', '#ffffff'); } } };
+    return { dur: 1.05, clip: [[0, 'stance'], [0.14, 'arms'], [0.24, 'point'], [0.86, 'point'], [1.05, 'stance']], ev: [[0.04, () => { sfx('charge'); G.say(f, '안경 반사광!', '#bffff5'); }], [0.26, () => { on = true; lz.visible = true; FX.light(f.pos(f.rig.headY), 0xffffff, 5, 0.3); }], [0.3, tick(20)], [0.42, tick(20)], [0.54, tick(20)], [0.66, tick(20)], [0.8, tick(34, true)], [0.84, () => { on = false; lz.visible = false; }]],
+      up(t, dt) { if (!f.puppet && t < 0.84) { const a = f.aim(o); f.face = turnTo(f.face, Math.atan2(a[0], a[1]), dt * (t < 0.26 ? 14 : 1.3)); }
+        const n = f.fwd(), h = f.rig.headY - 0.02;
+        if (t < 0.26) implode(V3(f.x + n[0] * 0.2, h, f.z + n[1] * 0.2), 0xffffff, 3, 0.8);
+        if (on) { const w = 1 + Math.sin(t * 70) * 0.3 + seg(t, 0.74, 0.8) * 1.4; lz.position.set(f.x + n[0] * 0.2, h, f.z + n[1] * 0.2); lz.rotation.set(0, f.face, 0); lz.scale.set(w, w, R);
+          for (let i = 0; i < 4; i++) { const r = rnd(0.4, R); FX.emit('A', f.x + n[0] * r, h + rnd(-0.1, 0.1), f.z + n[1] * r, rnd(-1, 1), rnd(-0.5, 1.5), rnd(-1, 1), i % 2 ? 0xffffff : col, 0.2, 0.03, 0.3, 0, 0); } FX.dot(f.x + n[0] * R, h, f.z + n[1] * R, 0xffffff, 0.7, 0.06); } },
+      end() { lz.visible = false; lz.scale.setScalar(1); } }; };
+
+  /* 유승혁 — 점화: 따라가는 불씨. 맞으면 불이 붙어 한동안 체력이 계속 깎인다 */
+  const ignite = (f, t) => { if (t._burn && !t._burn.dead) { t._burn.t = 0; t._burn.nx = 0.7; return; } G.say(t, '점화!', '#ffb070');
+    t._burn = addFx({ life: 3.75, nx: 0.7, up(e, dt) { if (t.hp <= 0) return false; const a = rnd(0, 6.28); FX.emit('A', t.x + Math.cos(a) * 0.3, t.y + rnd(0.2, 1.5), t.z + Math.sin(a) * 0.3, 0, rnd(2, 4.5), 0, [0xff5a1c, 0xffc23a, 0xff3b3b][(Math.random() * 3) | 0], 0.42, 0.04, 0.4, 0, 0.5); if (Math.random() < 0.3) FX.emit('N', t.x, t.y + 1.7, t.z, rnd(-0.3, 0.3), 1.6, rnd(-0.3, 0.3), 0x2a2a2a, 0.3, 0.7, 0.7, 0, 1, 0.3);
+        if (e.t >= e.nx) { e.nx += 0.7; G.hit(f, t, 15, { dot: true, ub: true, col: 0xff7a2a, css: '#ff9a50' }); FX.light(t.pos(1.0), 0xff5a1c, 1.6, 0.15); } } }); };
+  SK2.seunghyeok = (f, o) => ({ dur: 0.62, clip: [[0, 'stance'], [0.12, 'arms'], [0.24, 'point'], [0.42, 'point'], [0.62, 'stance']], ev: [[0.04, () => sfx('charge')], [0.24, () => { const n = f.aim(o), p = f.handPos('r'), col = 0xff7a2a; sfx('zap'); sfx('whoosh'); FX.blast(p, col, 1.0, 0.2); FX.light(p, col, 3, 0.2);
+      G.shoot({ x: p.x, y: Math.max(1.1, p.y), z: p.z, vx: n[0] * 14, vy: 0, vz: n[1] * 14, r: 0.4, size: 1.2, owner: f, dmg: 32, hit: { kb: 1, stun: 0.25, col: col }, kind: 'blob', col: 0xffc23a, trail: 0xff5a1c, tsize: 0.55, life: 2.2, home: 5,
+        onEnd: (q) => { const c = V3(q.x, q.y, q.z); FX.blast(c, col, 1.6, 0.3); FX.burst(c, { n: 26, col: [0xff5a1c, 0xffc23a, 0xffffff], sp: 6, up: 2, life: 0.5, size: 0.3, size1: 0.04 }); FX.light(c, col, 4, 0.3); sfx('heavy');
+          if (q.y > 0.3) for (const t of foes(f)) if (Math.hypot(t.x - q.x, t.z - q.z) < 1.4) ignite(f, t); } }); }]],
+    up(t) { if (t < 0.24) { const p = f.handPos('r'); implode(p, 0xff7a2a, 2, 0.7); } } });
 
 
   /* =====================================================
@@ -1600,7 +1666,7 @@ window.CHARS = [
       if (me) C.play([[0, 'stance'], [0.04, i % 4 ? 'cross' : 'jab'], [0.12, 'stance']]); else ptPlay(pt, [[0, 'stance'], [0.04, 'cross'], [0.12, 'stance']]);
       V.face = me ? vf0 : vf0 + PI; alt(V, i); X.hit(20, { col: me ? col : 0xffffff }); FX.slash(V.pos(rnd(0.9, 1.5)), 0, me ? f0 : f0 + PI, rnd(-1, 1), me ? col : 0xffffff, 1.6, 0.15); if (i % 2) FX.pop((i + 1) + ' HIT', 'sm', '#bffff5'); }]);
     ev.push([1.7, () => { G.timeScale = 0.4; C.play([[0, 'upperW']]); ptPlay(pt, [[0, 'upperW']]); FX.pop('하나, 둘…', 'sm', '#bffff5'); sfx('charge'); V.face = vf0; V.play([[0, 'dizzyA'], [0.3, 'dizzyB']]); }]);
-    ev.push([2.1, () => { G.timeScale = 1; C.play([[0, 'upper']]); ptPlay(pt, [[0, 'upper']]); X.hit(200, { col: col, heavy: true }); const p = V.pos(1.2); FX.pillar(V3(p.x, 0, p.z), col, 1.4, 10, 0.7); FX.blast(p, col, 3, 0.4); FX.lines('#bffff5', 0.45); FX.burst(p, { n: 60, col: [col, 0xffffff], sp: 13, life: 0.7, size: 0.24, grav: 5 }); FX.shake(1); sfx('boom'); FX.flash('#fff', 0.8, 0.35); FX.pop('찰떡 콤비!!', '', '#bffff5'); V.play('air'); }]);
+    ev.push([2.1, () => { G.timeScale = 1; C.play([[0, 'upper']]); ptPlay(pt, [[0, 'upper']]); X.hit(200, { col: col, heavy: true }); const p = V.pos(1.2); FX.pillar(V3(p.x, 0, p.z), col, 1.4, 10, 0.7); FX.blast(p, col, 3, 0.4); FX.lines('#bffff5', 0.45); FX.burst(p, { n: 60, col: [col, 0xffffff], sp: 13, life: 0.7, size: 0.24, grav: 5 }); FX.shake(1); sfx('boom'); FX.flash('#fff', 0.8, 0.35); FX.pop('찬찬듀오!!', '', '#bffff5'); V.play('air'); }]);
     ev.push([2.9, () => { const p = V.pos(0.1); FX.ring(p, col, 4, 0.45); dust(p, 14, 4); FX.shake(0.4); sfx('heavy'); V.play('down'); C.play([[0, 'victory']]); ptPlay(pt, [[0, 'neut'], [0.4, 'victory']]); }]);
     return { dur: 3.35, ev: ev,
       up(t) {
@@ -1908,25 +1974,30 @@ window.CHARS = [
   }
   /* 맞는 쪽 처리: 막기, 체력, 넉백, 쓰러짐. 막았으면 true */
   function takeHit(vic, att, dmg, o, n) {
+    if (!o.dot && !o.force && vic.script && vic.script.parry && vic.script.parry(att, o, n)) return true;
     if (canBlock(vic, o, n)) { blockHit(vic, att, dmg, o, n); return true; }
-    vic.hp = Math.max(0, vic.hp - dmg); vic.ult = Math.min(100, vic.ult + dmg * 0.05); hitFx(vic, o, dmg, att); comboAdd(att, vic);
+    vic.hp = Math.max(0, vic.hp - dmg); vic.ult = Math.min(100, vic.ult + dmg * 0.05);
+    if (o.dot) { vic.flashT = 0.05; if (dmg) num(vic.pos(vic.rig.headY + 0.15), dmg, false, o.css || '#ffb070'); } else { hitFx(vic, o, dmg, att); comboAdd(att, vic); }
+    if (o.seal) G.seal(vic, o.seal);
     const kb = o.kb || 0; if (o.slow) vic.slow = o.slow;
     if (vic.hp <= 0) { endScript(vic); const k = Math.max(Math.abs(kb), 7); vic.kbx = n[0] * k; vic.kbz = n[1] * k; setSt(vic, 'ko'); vic.vy = 6.5; vic.y = Math.max(vic.y, 0.02); vic.landed = false; vic.tilt = 0; vic.play('down'); fighterDown(att, vic); return false; }
+    if (o.dot) return false;
     if (vic.st === 'skill' && vic.armor > 0 && !o.down) return false;
     endScript(vic); vic.kbx = n[0] * kb; vic.kbz = n[1] * kb; vic.tilt = 0;
     if (o.down) { setSt(vic, 'down'); vic.vy = o.launch == null ? 5 : o.launch; vic.y = Math.max(vic.y, 0.02); vic.landed = vic.vy <= 0; vic.play('down'); }
     else { const b = Math.random() < 0.5; setSt(vic, 'hit'); vic.an = b ? 'h2' : 'h1'; vic.stun = o.stun || 0.25; vic.play(b ? 'hitB' : 'hit'); }
     return false;
   }
+  const parryOn = (vic, o) => !o.dot && !o.force && !!(vic.script && vic.script.parrying && vic.script.parrying());
   G.hit = function (att, vic, dmg, o) {
     o = o || {}; if (G.mode !== 'fight') return false;
     if (!att.local || vic.team === att.team) return false;        // 남이 움직이는 캐릭터의 판정은 그쪽 화면에서 한다
     if (!o.force && !G.canHit(vic)) return false;
     dmg = Math.round(dmg * att.def.pow * (att.dmgMul || 1) * (att.buffT > 0 ? att.buff : 1)); const n = o.dir || att.aim(vic);
     if (vic.local) { const blocked = takeHit(vic, att, dmg, o, n); att.ult = Math.min(100, att.ult + dmg * (blocked ? 0.03 : 0.085)); return true; }
-    const blocked = canBlock(vic, o, n); att.ult = Math.min(100, att.ult + dmg * (blocked ? 0.03 : 0.085));
-    if (blocked) guardFx(vic, n, o.heavy); else { hitFx(vic, o, dmg, att); comboAdd(att, vic); if (!o.down && vic.st !== 'hit') { endScript(vic); vic.st = 'hit'; vic.stT = 0; vic.play('hit'); vic.pred = 0.45; } }
-    G.net.ev('hit', [att.slot, vic.slot, dmg, o.kb || 0, o.down ? 1 : 0, o.launch == null ? 5 : o.launch, o.stun || 0.25, o.col || 0xffe2a0, o.heavy ? 1 : 0, Math.round(n[0] * 1000) / 1000, Math.round(n[1] * 1000) / 1000, o.slow || 0, o.force ? 1 : 0, o.ub ? 1 : 0]);
+    const blocked = canBlock(vic, o, n) || parryOn(vic, o); att.ult = Math.min(100, att.ult + dmg * (blocked ? 0.03 : 0.085));
+    if (blocked) guardFx(vic, n, o.heavy); else if (o.dot) { vic.flashT = 0.05; if (dmg) num(vic.pos(vic.rig.headY + 0.15), dmg, false, o.css || '#ffb070'); } else { hitFx(vic, o, dmg, att); comboAdd(att, vic); if (!o.down && vic.st !== 'hit') { endScript(vic); vic.st = 'hit'; vic.stT = 0; vic.play('hit'); vic.pred = 0.45; } }
+    G.net.ev('hit', [att.slot, vic.slot, dmg, o.kb || 0, o.down ? 1 : 0, o.launch == null ? 5 : o.launch, o.stun || 0.25, o.col || 0xffe2a0, o.heavy ? 1 : 0, Math.round(n[0] * 1000) / 1000, Math.round(n[1] * 1000) / 1000, o.slow || 0, o.force ? 1 : 0, o.ub ? 1 : 0, o.seal || 0, o.dot ? 1 : 0]);
     return true;
   };
   /* 스킬 컷씬. 피했으면 빗나가고, 막았으면 평범하게 막히고, 맞았으면 짧은 컷씬이 나온다 */
@@ -1938,10 +2009,10 @@ window.CHARS = [
   /* 다른 화면에서 판정한 타격이 도착했다. 맞는 캐릭터를 내가 움직이면 받아들이고, 아니면 이펙트만 보여 준다 */
   G.netHit = function (a) {
     if (!M || !M.net || G.mode !== 'fight') return; const att = M.fs[a[0]], vic = M.fs[a[1]]; if (!att || !vic || att.local || att.team === vic.team) return;
-    const o = { kb: +a[3] || 0, down: !!a[4], launch: +a[5] || 0, stun: +a[6] || 0.25, col: a[7], heavy: !!a[8], slow: +a[11] || 0, force: !!a[12], ub: !!a[13] }, n = [+a[9] || 0, +a[10] || 0], dmg = Math.max(0, Math.min(999, +a[2] || 0));
+    const o = { kb: +a[3] || 0, down: !!a[4], launch: +a[5] || 0, stun: +a[6] || 0.25, col: a[7], heavy: !!a[8], slow: +a[11] || 0, force: !!a[12], ub: !!a[13], seal: +a[14] || 0, dot: !!a[15] }, n = [+a[9] || 0, +a[10] || 0], dmg = Math.max(0, Math.min(999, +a[2] || 0));
     if (!o.force && !G.canHit(vic)) return;
     if (vic.local) takeHit(vic, att, dmg, o, n);
-    else if (canBlock(vic, o, n)) guardFx(vic, n, o.heavy); else hitFx(vic, o, 0, att);
+    else if (canBlock(vic, o, n) || parryOn(vic, o)) guardFx(vic, n, o.heavy); else if (!o.dot) hitFx(vic, o, 0, att);
   };
   /* 남이 움직이는 캐릭터(꼭두각시): 받은 상태를 부드럽게 따라가고, 동작만 재생한다 */
   function puppetAct(f, o, an) {
@@ -2079,7 +2150,7 @@ window.CHARS = [
   }
   G.clearProjNear = function (x, z, r, owner) { for (const p of projs) if (!p.dead && p.owner.team !== owner.team && Math.hypot(p.x - x, p.z - z) < r) { FX.burst(new V3(p.x, p.y, p.z), { n: 14, col: [0xffa02a, 0xffffff], sp: 5, life: 0.3, size: 0.18 }); killProj(p, true); } };
   G.getM = () => M;
-  function clearProjs() { projs.forEach(p => { if (!p.dead) killProj(p, true); }); projs = []; }
+  function clearProjs() { projs.forEach(p => { if (!p.dead) killProj(p, true); }); projs = []; if (G.clearFx) G.clearFx(); }
 
   /* ---------- 궁극기 컷씬 ---------- */
   const INTRO = 1.25;
@@ -2144,8 +2215,8 @@ window.CHARS = [
   };
 
   /* ---------- 상대 AI ---------- */
-  const RNG2 = { jaehee: [1.5, 6], hyeonu: [0, 0], seou: [0, 3.8], jian: [1.5, 7], jiho: [0, 4.2], hayul: [2.5, 9], sanghyeon: [0, 0], ichan: [3, 12], seunghyeok: [0, 2.6] };
-  const RNG = { jaehee: [3.5, 11], hyeonu: [0, 4.2], seou: [1.5, 6], jian: [1, 5], jiho: [0, 9], hayul: [1.6, 3.7], sanghyeon: [0, 4.6], ichan: [0, 8], seunghyeok: [3.5, 12] };
+  const RNG2 = { jaehee: [0, 3.4], hyeonu: [0, 0], seou: [0, 0], jian: [2, 9], jiho: [1.5, 7.5], hayul: [2, 8], sanghyeon: [0, 0], ichan: [1.5, 8], seunghyeok: [1.5, 9] };
+  const RNG = { jaehee: [3.5, 11], hyeonu: [0, 4.2], seou: [1.5, 6], jian: [1, 5], jiho: [0, 9], hayul: [2, 4.2], sanghyeon: [0, 4.6], ichan: [0, 8], seunghyeok: [3.5, 12] };
   function aiCmd(f, o, dt, c) {
     const A = f.ai, df = A.diff, d = G.dist(f, o), reach = f.def.reach; A.t -= dt;
     c.mx = A.mx; c.mz = A.mz; c.atk = c.dodge = c.s1 = c.s2 = c.ult = c.guard = false;
@@ -2154,7 +2225,7 @@ window.CHARS = [
     if (A.guardT > 0) { A.guardT -= dt; c.guard = true; c.mx = c.mz = 0; return; }
     if (A.t <= 0) {
       A.t = [0.36, 0.2, 0.12][df] * rnd(0.7, 1.3); const r = Math.random(), k2 = Math.random() < 0.5 ? 1 : 0, rg = (k2 ? RNG2 : RNG)[f.def.id] || [0, 4], kind = f.def.skills[k2].ai; A.want = null;
-      const okS = f.cds[k2] <= 0 && !(f.seal > 0) && (kind === 'heal' ? (f.hp < f.def.hp * 0.62 && d > 2.8) : kind === 'buff' ? (!(f.buffT > 0) && d > 2.8) : (d >= rg[0] && d <= rg[1] && G.canHit(o)));
+      const okS = f.cds[k2] <= 0 && !(f.seal > 0) && (kind === 'heal' ? (f.hp < f.def.hp * 0.62 && d > 2.8) : kind === 'buff' ? (!(f.buffT > 0) && d > 2.8) : kind === 'parry' ? (d < 3.4 && (o.st === 'atk' || o.st === 'skill')) : (d >= rg[0] && d <= rg[1] && G.canHit(o)));
       if (f.ult >= 100 && alive(o) && o.st !== 'down' && o.st !== 'getup' && r < [0.2, 0.5, 0.85][df]) A.want = 'ult';
       else if (okS && r < (kind ? 0.8 : [0.22, 0.45, 0.7][df])) A.want = k2 ? 's2' : 's1';
       else if (d > reach + 0.1) { A.mz = 1; A.mx = Math.random() < 0.3 ? (Math.random() < 0.5 ? -0.7 : 0.7) : 0; if (rg[0] >= 2.5 && f.cds[k2] < 1.2 && d > rg[0] && d < 7) { A.mz = 0; A.mx = Math.random() < 0.5 ? -1 : 1; } }
@@ -2383,7 +2454,7 @@ window.CHARS = [
         if (G.mode !== 'fight') break;
       }
       if (G.mode === 'fight') {
-        stepProjs(dt);
+        stepProjs(dt); if (G.tickFx) G.tickFx(dt);
         const fs = M.fs;
         for (let i = 0; i < fs.length; i++) for (let j = i + 1; j < fs.length; j++) {
           const a = fs[i], b = fs[j]; if (a.hp <= 0 || b.hp <= 0 || a.st === 'held' || b.st === 'held' || a.y >= 0.5 || b.y >= 0.5) continue;
