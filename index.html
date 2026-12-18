@@ -1788,10 +1788,10 @@ window.CHARS = [
   /* ---------- 난이도와 진행 ---------- */
   const P1 = ['bite', 'tail', 'roar', 'shout', 'stomp'];
   const DIFF = [
-    { hp: 4200, dmg: 0.5, tele: 1.4, gap: [1.7, 2.4], spd: 1.7, turn: 1.5, pats: ['bite', 'tail', 'roar'] },
-    { hp: 6500, dmg: 0.8, tele: 1.0, gap: [1.1, 1.7], spd: 2.3, turn: 2.2, pats: P1 },
-    { hp: 11000, dmg: 1.0, tele: 0.92, gap: [0.8, 1.3], spd: 2.5, turn: 2.4, pats: P1,
-      p2: { dmg: 1.2, tele: 0.74, gap: [0.35, 0.75], spd: 3.5, turn: 3.2, pats: ['bite', 'tail', 'roar3', 'shout', 'rain', 'charge', 'breath'] } }
+    { hp: 4200, dmg: 0.9, tele: 1.4, gap: [1.7, 2.4], spd: 1.7, turn: 1.5, pats: ['bite', 'tail', 'roar'] },
+    { hp: 6500, dmg: 1.6, tele: 1.0, gap: [1.1, 1.7], spd: 2.3, turn: 2.2, pats: P1 },
+    { hp: 11000, dmg: 1.8, tele: 0.92, gap: [0.8, 1.3], spd: 2.5, turn: 2.4, pats: P1,
+      p2: { dmg: 2.2, tele: 0.74, gap: [0.35, 0.75], spd: 3.5, turn: 3.2, pats: ['bite', 'tail', 'roar3', 'shout', 'rain', 'charge', 'breath'] } }
   ];
   G.bossHpFor = (n, diff) => Math.round((DIFF[diff] || DIFF[1]).hp * (1 + 0.8 * (clampN(n | 0, 1, 6) - 1)));
   G.bossDef = (n, diff) => Object.assign({}, G.BOSS, { hp: G.bossHpFor(n, diff) });
